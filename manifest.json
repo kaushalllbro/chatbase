@@ -1,0 +1,25 @@
+{
+  "name": "BudChat — Made With Love",
+  "short_name": "BudChat",
+  "description": "A private chat app for two — Made With Love by Kaushal Sharma",
+  "start_url": "./BudChat.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a0a1f",
+  "theme_color": "#e91e63",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23ff4d8d'/><stop offset='1' stop-color='%237a1fa2'/></linearGradient></defs><rect width='192' height='192' rx='42' fill='url(%23g)'/><path fill='white' d='M96 152s-44-26-44-62a26 26 0 0 1 44-19 26 26 0 0 1 44 19c0 36-44 62-44 62z'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23ff4d8d'/><stop offset='1' stop-color='%237a1fa2'/></linearGradient></defs><rect width='512' height='512' rx='112' fill='url(%23g)'/><path fill='white' d='M256 405s-117-69-117-165a69 69 0 0 1 117-50 69 69 0 0 1 117 50c0 96-117 165-117 165z'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
